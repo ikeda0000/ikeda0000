@@ -9,7 +9,7 @@
   </a>
 </p>
 
-## 👋 About Me
+## About Me
 
 Web のフロントからサーバーサイド、外部サービス連携までを一人で通して作るフルスタックエンジニアです。
 受託開発を中心に、**企業サイト・LP・会員制 EC・業務システム**の設計から運用までを担当しています。
@@ -23,35 +23,6 @@ const chami = {
   motto: "作って終わりではなく、運用で困らない仕組みまで",
 };
 ```
-
-## 🛠 Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react&perline=9" alt="frontend" /><br/>
-  <img src="https://skillicons.dev/icons?i=php,wordpress,python,django,flask,nodejs,mysql&perline=9" alt="backend" /><br/>
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,linux,vscode,figma,powershell&perline=9" alt="tools" />
-</p>
-
-## 🚀 What I Build
-
-> 実務のリポジトリはクライアントワークのため非公開です。ジャンルと技術要素のみ紹介します。
-
-| 領域 | 内容 | 主な技術 |
-| --- | --- | --- |
-| 🛒 **会員制 EC / ファンクラブ** | 会員種別・会員番号管理を備えたファンクラブサイト、独自プラグイン開発 | WordPress, WooCommerce Memberships, PHP |
-| 🏢 **企業サイト / LP** | コーポレートサイト・LP のオリジナルテーマ制作（10件以上） | PHP, SCSS, JavaScript |
-| 💬 **LINE 連携** | LINE Messaging API を使った通知・メッセージ配信の構築 | PHP, LINE Messaging API |
-| 🔐 **IoT 連携** | スマートロック等の IoT デバイスを Web から制御する仕組み | SwitchBot API, PHP |
-| 🧾 **POS / 業務システム** | フロントと API を分離した POS システム、シフト管理、予約管理 | React, TypeScript, Python |
-| 📊 **社内ツール / 自動化** | 財務・シミュレーション系アプリ、エラーログ監視ダッシュボード、日次タスク通知 | Django, Flask, PowerShell |
-| 🛍 **Shopify** | Shopify アプリ / テーマのカスタマイズ | TypeScript, Liquid |
-
-## 🤖 How I Work
-
-- **AI ネイティブな開発フロー** — Claude Code で実装し、別モデル（Codex）でクロスレビューしてから PR を出す
-- **git worktree による並列開発** — 複数タスクを独立した作業ツリーで同時に進める
-- **ローカル環境のコンテナ化** — WordPress 案件は DDEV / Docker で本番相当の環境を再現
-- **運用まで見る** — main / dev のブランチ運用、ホットフィックス手順、ドキュメント整備
 
 <!-- Footer -->
 <p align="center">
