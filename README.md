@@ -53,12 +53,6 @@ const chami = {
 - **ローカル環境のコンテナ化** — WordPress 案件は DDEV / Docker で本番相当の環境を再現
 - **運用まで見る** — main / dev のブランチ運用、ホットフィックス手順、ドキュメント整備
 
-## 📈 GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ikeda0000&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true&area_color=1f6feb&hide_border=true" alt="activity graph" width="100%" />
-</p>
-
 <!-- Footer -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="footer" />
